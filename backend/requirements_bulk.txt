@@ -1,0 +1,4 @@
+# Dependencias para carga masiva de archivos
+pandas>=2.0.0
+openpyxl>=3.10.0
+python-multipart>=0.0.5
