@@ -1,0 +1,13 @@
+echo "node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dist/
+.vite/
+logs/
+*.log
+*.sqlite3
+.vscode/
+.idea/" > .gitignore

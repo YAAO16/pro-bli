@@ -1,0 +1,63 @@
+2026-07-11T18:03:37.388692-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:03:40.669348-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo@itp.edu.co
+2026-07-11T18:04:47.609476-0500 | INFO | app.api.routes.prestamos_libros:create_prestamo:20 - Payload recibido: {'identificacion': '168821', 'nombre_completo': 'adrian', 'correo_electronico': 'yeinerangulo2020@itp.edu.co', 'telefono': '123456789', 'libro_id': 8, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 16), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T18:04:59.527945-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:05:01.252611-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:05:03.180639-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo@itp.edu.co
+2026-07-11T18:05:04.467582-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo@itp.edu.co
+2026-07-11T18:10:16.498774-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:10:19.169060-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:20:03.596263-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T18:20:10.434321-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:20:15.395290-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:25:07.562753-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:25:09.387468-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:27:24.114399-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:27:26.320397-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:28:08.332403-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:28:11.760974-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:31:32.478595-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:31:34.339191-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:32:18.182228-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:32:21.423082-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:34:57.031268-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:35:00.421298-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:35:28.943839-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T18:35:30.291463-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:35:31.767460-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:45:30.170331-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T18:45:44.073944-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T18:47:11.146660-0500 | INFO | app.api.routes.prestamos_equipos:create_prestamo:25 - Payload recibido en POST /prestamos-equipos: {'identificacion': '1193221281', 'nombre_completo': 'yeiner', 'correo_electronico': 'yeinerangulo2020@itp.edu.co', 'telefono': '987654321', 'activo_id': 4, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 16), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T18:47:18.422452-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:47:20.304840-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:47:56.812360-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:47:59.721725-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:48:07.928293-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:48:10.279218-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:54:11.185181-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T18:54:13.282008-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:54:15.587482-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T18:54:44.695273-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:54:46.598966-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T19:07:44.382036-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T19:07:46.761835-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T19:08:21.287979-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T19:08:23.928255-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T19:17:52.951610-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T19:21:49.673181-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T19:38:32.289852-0500 | INFO | app.api.routes.auth:refresh_token:51 - Refresh token para: gi1b3rt0
+2026-07-11T19:45:43.942756-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T20:06:16.436538-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T20:12:42.558424-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:12:44.427599-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co
+2026-07-11T20:13:45.095081-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:14:20.317731-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:15:27.057278-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T20:15:30.702796-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:16:14.279669-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:16:15.272205-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:16:17.038034-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:17:08.816296-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:17:45.765635-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 0 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:18:07.051461-0500 | INFO | app.api.routes.email:send_reminders:148 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T20:18:08.829428-0500 | INFO | app.api.routes.email:enviar_correo:33 - Correo enviado a yeinerangulo2020@itp.edu.co

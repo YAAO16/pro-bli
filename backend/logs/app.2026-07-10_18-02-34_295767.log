@@ -1,0 +1,271 @@
+2026-07-10T18:02:34.289168-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T18:04:06.940890-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-10T18:05:38.567808-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T18:19:40.877408-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T18:19:50.577064-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-10T18:20:36.334573-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-10T18:20:53.673666-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T18:30:07.167122-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: adrian
+2026-07-10T18:30:25.814539-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T19:45:49.964289-0500 | INFO | app.api.middleware_logs:dispatch:11 - OPTIONS /dashboard/metrics - Status: 200 - Tiempo: 0.002s
+2026-07-10T19:45:49.972828-0500 | INFO | app.api.middleware_logs:dispatch:11 - GET /dashboard/metrics - Status: 404 - Tiempo: 0.001s
+2026-07-10T19:51:36.113522-0500 | INFO | app.api.middleware_logs:dispatch:11 - GET /dashboard/metrics - Status: 404 - Tiempo: 0.001s
+2026-07-10T19:53:55.352113-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T19:56:11.668792-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T19:58:43.277345-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T20:18:24.084822-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T20:29:26.838599-0500 | ERROR | app.api.middleware:error_handler_middleware:14 - Unhandled exception: Traceback (most recent call last):
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\base.py", line 157, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ADRIAN\Desktop\pro-bli\backend\app\api\middleware.py", line 9, in error_handler_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\base.py", line 163, in call_next
+    raise app_exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\routing.py", line 214, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\concurrency.py", line 39, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\Desktop\pro-bli\backend\app\api\routes\prestamos_libros.py", line 26, in get_prestamos
+    query = db.query(PrestamoLibro).options(joinedload(PrestamoLibro.libro))
+                                                       ^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'PrestamoLibro' has no attribute 'libro'
+
+2026-07-10T20:36:30.037965-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T20:53:35.521243-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T20:53:55.713414-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-10T20:54:24.366019-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-10T20:55:07.135443-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T14:02:27.024226-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T14:06:17.584094-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T14:26:03.347525-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T14:43:32.149599-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T14:48:22.545636-0500 | INFO | app.api.routes.prestamos_equipos:create_prestamo:24 - Payload recibido en POST /prestamos-equipos: {'identificacion': '1193221281', 'nombre_completo': 'YEINER', 'correo_electronico': 'yeinerangulo2020@itp.edu.co', 'telefono': '3144046644', 'activo_id': 8, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 12), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T15:14:24.128248-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T15:19:20.435578-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T15:20:07.609166-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T15:21:05.095516-0500 | INFO | app.api.routes.admin:add_column:51 - Columna prueba agregada a libros por admin
+2026-07-11T15:21:48.208258-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T15:23:22.043509-0500 | ERROR | app.api.middleware:error_handler_middleware:14 - Unhandled exception: Traceback (most recent call last):
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\default.py", line 941, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 563, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 825, in _read_query_result
+    result.read()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 1199, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.IntegrityError: (1451, 'Cannot delete or update a parent row: a foreign key constraint fails (`biblioteca`.`prestamos_equipos`, CONSTRAINT `fk_prestamo_equipo_activo` FOREIGN KEY (`activo_id`) REFERENCES `activos_fijos` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ADRIAN\Desktop\pro-bli\backend\app\api\middleware.py", line 9, in error_handler_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\base.py", line 163, in call_next
+    raise app_exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 715, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 735, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 288, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 76, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 73, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\routing.py", line 301, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\routing.py", line 214, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\concurrency.py", line 39, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\Desktop\pro-bli\backend\app\api\routes\activos.py", line 52, in delete_activo
+    if not repo.delete(activo_id):
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\Desktop\pro-bli\backend\app\infrastructure\repositories\base_repository.py", line 38, in delete
+    self.db.commit()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 2028, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 4352, in flush
+    self._flush(objects)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 4487, in _flush
+    with util.safe_reraise():
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\session.py", line 4448, in _flush
+    flush_context.execute()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 679, in execute
+    util.preloaded.orm_persistence.delete_obj(
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\persistence.py", line 193, in delete_obj
+    _emit_delete_statements(
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1465, in _emit_delete_statements
+    c = connection.execute(
+        ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1418, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\sql\elements.py", line 515, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1640, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\sqlalchemy\engine\default.py", line 941, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 563, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 825, in _read_query_result
+    result.read()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 1199, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\ADRIAN\AppData\Local\Programs\Python\Python312\Lib\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1451, 'Cannot delete or update a parent row: a foreign key constraint fails (`biblioteca`.`prestamos_equipos`, CONSTRAINT `fk_prestamo_equipo_activo` FOREIGN KEY (`activo_id`) REFERENCES `activos_fijos` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE)')
+[SQL: DELETE FROM activos_fijos WHERE activos_fijos.id = %(id)s]
+[parameters: {'id': 8}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+2026-07-11T15:37:59.081135-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T15:56:17.272667-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T15:57:12.390596-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T15:57:21.604297-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T16:13:26.642284-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T16:23:05.158748-0500 | INFO | app.api.routes.prestamos_libros:create_prestamo:20 - Payload recibido: {'identificacion': '1193221281', 'nombre_completo': 'yeiner', 'correo_electronico': 'yeinerangulo@itp.edu.co', 'telefono': '123456789', 'libro_id': 1, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 12), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T16:23:25.635374-0500 | INFO | app.api.routes.prestamos_libros:create_prestamo:20 - Payload recibido: {'identificacion': '1193221281', 'nombre_completo': 'yeiner', 'correo_electronico': 'yeinerangulo@itp.edu.co', 'telefono': '123456789', 'libro_id': 10, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 13), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T16:30:05.051269-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-11T16:30:27.420316-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T16:31:23.610172-0500 | INFO | app.api.routes.prestamos_equipos:create_prestamo:23 - Payload recibido en POST /prestamos-equipos: {'identificacion': '123', 'nombre_completo': 'prueba', 'correo_electronico': 'fennacicrefreu-6368@yopmail.com', 'telefono': '12345', 'activo_id': 1, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 12), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T16:33:34.614802-0500 | INFO | app.api.routes.prestamos_equipos:create_prestamo:23 - Payload recibido en POST /prestamos-equipos: {'identificacion': '123456789', 'nombre_completo': 'prueba', 'correo_electronico': 'fennacicrefreu-6368@yopmail.com', 'telefono': '987654321', 'activo_id': 2, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 15), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T16:34:37.092076-0500 | INFO | app.api.routes.prestamos_libros:create_prestamo:20 - Payload recibido: {'identificacion': '1193221281', 'nombre_completo': 'yeiner', 'correo_electronico': 'yeinerangulo@itp.edu.co', 'telefono': '123456789', 'libro_id': 1, 'fecha_prestamo': None, 'fecha_devolucion_esperada': datetime.date(2026, 7, 16), 'estado': 'prestado', 'observaciones': None}
+2026-07-11T18:00:54.725125-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: gi1b3rt0
+2026-07-11T18:01:23.412707-0500 | INFO | app.api.routes.email:send_reminders:138 - Recordatorios enviados a 1 destinatarios por Gilberto _Bibliotecario
+2026-07-11T18:01:27.730539-0500 | INFO | app.api.routes.email:enviar_correo:32 - Correo enviado a yeinerangulo@itp.edu.co

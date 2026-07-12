@@ -1,0 +1,3 @@
+2026-07-09T17:32:45.601130-0500 | INFO | app.main:root:44 - Root endpoint accessed
+2026-07-09T17:34:18.504932-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
+2026-07-09T17:35:21.078151-0500 | INFO | app.api.routes.auth:login:25 - Login exitoso: @dm1nItp
