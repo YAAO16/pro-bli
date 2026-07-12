@@ -7,10 +7,10 @@ from app.core.database import engine, Base
 from app.core.config import settings
 from app.api.routes import dashboard
 from app.api.routes import email
-from app.api.middleware_logs import SessionMiddleware
+# from app.api.middleware_logs import SessionMiddleware  # <-- Comentar si no existe
+from app.api.middleware_logs import LoggingMiddleware  # <-- Usar el que existe
 
-
-# Crear tablas (si no existen, en producción usar migraciones)
+# Crear tablas
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
@@ -30,10 +30,13 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Middleware de manejo de errores
+# Middleware de manejo de errores (debe ir antes de los routers)
 app.middleware("http")(error_handler_middleware)
 
-# Incluir routers
+# Middleware de logging (opcional, si quieres registrar todas las peticiones)
+app.add_middleware(LoggingMiddleware)  # <-- Cambiado a LoggingMiddleware
+
+# Incluir routers (el orden no importa aquí, solo dentro de cada router)
 app.include_router(auth.router)
 app.include_router(usuarios.router)
 app.include_router(libros.router)
@@ -41,11 +44,10 @@ app.include_router(activos.router)
 app.include_router(prestamos_libros.router)
 app.include_router(prestamos_equipos.router)
 app.include_router(plantillas_correo.router)
-app.include_router(admin.router)               # Para /admin/...
-app.include_router(admin.router_dashboard)     # <--- Para /dashboard/...
-app.include_router(dashboard.router_bibliotecario)
-app.include_router(email.router)  # <--- Agregar el router de email
-app.add_middleware(SessionMiddleware)  # <--- Agregar el middleware de sesión
+app.include_router(admin.router)                     # Para /admin/...
+app.include_router(admin.router_dashboard)           # Para /dashboard/metrics (admin)
+app.include_router(dashboard.router_bibliotecario)   # Para /bibliotecario/dashboard
+app.include_router(email.router)                     # Para /email/...
 
 @app.get("/")
 async def root():

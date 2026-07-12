@@ -31,7 +31,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         })
         .finally(() => setLoading(false));
     } else {
-      setLoading(false);
+      setLoading(false); // <--- ¡Esto es CRUCIAL!
     }
   }, []);
 

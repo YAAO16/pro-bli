@@ -1,7 +1,7 @@
 import React from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
-import Layout from '../components/common/Layout';
+import { useAuth } from '../context/AuthContext';  // ✅ Ruta corregida
+import Layout from '../components/common/Layout';  // ✅ Importar Layout
 import Login from '../components/auth/Login';
 import AdminDashboard from '../pages/AdminDashboard';
 import BibliotecarioDashboard from '../pages/BibliotecarioDashboard';

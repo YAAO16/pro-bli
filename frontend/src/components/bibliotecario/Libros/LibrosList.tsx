@@ -8,6 +8,7 @@ import ActionButton from '../../ui/ActionButton';
 import Pagination from '../../ui/Pagination';
 import { PlusIcon } from '@heroicons/react/24/outline';
 import LibroForm from './LibroForm';
+import ImportModal from '../../ui/ImportModal';
 
 const LibrosList: React.FC = () => {
   const [libros, setLibros] = useState<Libro[]>([]);
@@ -15,6 +16,7 @@ const LibrosList: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [showForm, setShowForm] = useState(false);
   const [editingLibro, setEditingLibro] = useState<Libro | null>(null);
+  const [showImportModal, setShowImportModal] = useState(false);
 
   // Paginación
   const [currentPage, setCurrentPage] = useState(1);
@@ -91,13 +93,24 @@ const LibrosList: React.FC = () => {
         title="Catálogo de Libros"
         subtitle={`${filtered.length} libros registrados`}
         actions={
-          <button
-            onClick={() => setShowForm(true)}
-            className="flex items-center gap-1 bg-[#F5A51D] hover:bg-[#E09414] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
-          >
-            <PlusIcon className="h-4 w-4" />
-            Nuevo Libro
-          </button>
+          <>
+            <button
+              onClick={() => setShowImportModal(true)}
+              className="flex items-center gap-1 bg-[#18668F] hover:bg-[#0D4A6B] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+            >
+              📤 Importar
+            </button>
+            <button
+              onClick={() => {
+                setEditingLibro(null);
+                setShowForm(true);
+              }}
+              className="flex items-center gap-1 bg-[#F5A51D] hover:bg-[#E09414] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+            >
+              <PlusIcon className="h-4 w-4" />
+              Nuevo Libro
+            </button>
+          </>
         }
       >
         <div className="mb-4">
@@ -152,6 +165,21 @@ const LibrosList: React.FC = () => {
             setEditingLibro(null);
           }}
           onSuccess={handleFormSuccess}
+        />
+      )}
+
+      {showImportModal && (
+        <ImportModal
+          isOpen={showImportModal}
+          onClose={() => setShowImportModal(false)}
+          onSuccess={() => {
+            setShowImportModal(false);
+            fetchLibros();
+          }}
+          title="Importar Libros desde Excel/CSV"
+          endpoint="/libros/importar"
+          plantillaEndpoint="/libros/plantilla" 
+          columnas={['codigo', 'titulo', 'autor', 'ubicacion', 'observacion']}
         />
       )}
     </div>

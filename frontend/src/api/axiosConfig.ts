@@ -10,7 +10,6 @@ const axiosInstance = axios.create({
   },
 });
 
-// Interceptor para agregar el token a todas las solicitudes
 axiosInstance.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem('access_token');
@@ -22,7 +21,6 @@ axiosInstance.interceptors.request.use(
   (error) => Promise.reject(error)
 );
 
-// Interceptor para manejar refresh token
 axiosInstance.interceptors.response.use(
   (response) => response,
   async (error) => {

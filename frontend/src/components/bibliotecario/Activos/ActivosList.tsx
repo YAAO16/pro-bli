@@ -9,6 +9,7 @@ import ActionButton from '../../ui/ActionButton';
 import Pagination from '../../ui/Pagination';
 import { PlusIcon } from '@heroicons/react/24/outline';
 import ActivoForm from './ActivoForm';
+import ImportModal from '../../ui/ImportModal';
 
 const ActivosList: React.FC = () => {
   const [activos, setActivos] = useState<ActivoFijo[]>([]);
@@ -18,6 +19,7 @@ const ActivosList: React.FC = () => {
   const [editingActivo, setEditingActivo] = useState<ActivoFijo | null>(null);
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 10;
+  const [showImportModal, setShowImportModal] = useState(false);
 
   const { get, delete: deleteRequest } = useApi();
 
@@ -87,18 +89,29 @@ const ActivosList: React.FC = () => {
   return (
     <div className="space-y-6">
       <Card
-        title="Activos Fijos"
-        subtitle={`${filtered.length} activos registrados`}
-        actions={
-          <button
-            onClick={() => setShowForm(true)}
-            className="flex items-center gap-1 bg-[#F5A51D] hover:bg-[#E09414] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
-          >
-            <PlusIcon className="h-4 w-4" />
-            Nuevo Activo
-          </button>
-        }
-      >
+          title="Activos Fijos"
+          subtitle={`${filtered.length} activos registrados`}
+          actions={
+            <>
+              <button
+                onClick={() => setShowImportModal(true)}
+                className="flex items-center gap-1 bg-[#18668F] hover:bg-[#0D4A6B] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+              >
+                📤 Importar
+              </button>
+              <button
+                onClick={() => {
+                  setEditingActivo(null);
+                  setShowForm(true);
+                }}
+                className="flex items-center gap-1 bg-[#F5A51D] hover:bg-[#E09414] text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+              >
+                <PlusIcon className="h-4 w-4" />
+                Nuevo Activo
+              </button>
+            </>
+          }
+        >
         <div className="mb-4">
           <SearchBar onSearch={handleSearch} placeholder="Buscar por placa, código o nombre..." />
         </div>
@@ -159,6 +172,22 @@ const ActivosList: React.FC = () => {
           onSuccess={handleFormSuccess}
         />
       )}
+
+      <ImportModal
+        isOpen={showImportModal}
+        onClose={() => setShowImportModal(false)}
+        onSuccess={() => {
+          setShowImportModal(false);
+          fetchActivos();
+        }}
+        title="Importar Activos Fijos desde Excel/CSV"
+        endpoint="/activos/importar"
+        plantillaEndpoint="/activos/plantilla"
+        columnas={[
+          'placa', 'codigo', 'nombre_activo', 'fecha_ingreso', 'fecha_adquisicion',
+          'tipo_ingreso', 'estado', 'valor_adquisicion', 'vida_util_meses'
+        ]}
+      />
     </div>
   );
 };
